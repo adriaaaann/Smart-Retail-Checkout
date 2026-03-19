@@ -1,0 +1,21 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 14
+
+names:
+  0: banana_wb
+  1: banana_wob
+  2: blackberries
+  3: raspberry
+  4: lemon_wb
+  5: lemon_wob
+  6: grapes_wb
+  7: grapes_wob
+  8: tomato_wb
+  9: tomato_wob
+  10: apple_wb
+  11: apple_wob
+  12: chilli_wb
+  13: chilli_wob

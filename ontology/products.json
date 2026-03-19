@@ -1,0 +1,42 @@
+{
+  "banana": {
+    "display_name": "Banana",
+    "category": "Fruit",
+    "price_per_kg_lkr": 100
+  },
+  "apple": {
+    "display_name": "Apple",
+    "category": "Fruit",
+    "price_per_kg_lkr": 300
+  },
+  "grapes": {
+    "display_name": "Grapes",
+    "category": "Fruit",
+    "price_per_kg_lkr": 380
+  },
+  "lemon": {
+    "display_name": "Lemon",
+    "category": "Fruit",
+    "price_per_kg_lkr": 140
+  },
+  "tomato": {
+    "display_name": "Tomato",
+    "category": "Vegetable",
+    "price_per_kg_lkr": 200
+  },
+  "chilli": {
+    "display_name": "Chilli",
+    "category": "Vegetable",
+    "price_per_kg_lkr": 450
+  },
+  "blackberries": {
+    "display_name": "Blackberries",
+    "category": "Fruit",
+    "price_per_kg_lkr": 600
+  },
+  "raspberry": {
+    "display_name": "Raspberry",
+    "category": "Fruit",
+    "price_per_kg_lkr": 650
+  }
+}
